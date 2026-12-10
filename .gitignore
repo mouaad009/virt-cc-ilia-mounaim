@@ -12,3 +12,4 @@ student.json
 credentials.json
 *.pem
 *.key
+kubeconfig*
